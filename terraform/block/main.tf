@@ -16,7 +16,7 @@ resource "aws_s3_bucket" "demo" {
   bucket = "tf-import-demo-2-yonta-sandbox"
 }
 
-import {
-  to = aws_s3_bucket.demo
-  id = "tf-import-demo-2-yonta-sandbox"
-}
+# import {
+#   to = aws_s3_bucket.demo
+#   id = "tf-import-demo-2-yonta-sandbox"
+# }
